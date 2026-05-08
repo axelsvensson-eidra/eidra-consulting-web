@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "title": "For Clients — Eidra Consulting",
+    "description": "Strategy that moves. Execution that delivers. Eidra Consulting brings together management consulting rigor and the capability to execute across five interconnected practices.",
+    "ogImage": "/images/og-clients.jpg"
+  },
+  "hero": {
+    "eyebrow": "For clients",
+    "headline": "Strategy that moves.\nExecution that delivers.",
+    "subline": "We deliver strategic direction and impactful execution, mastering all aspects of growth — from the boardroom to the market."
+  },
+  "why": {
+    "eyebrow": "Why choose us",
+    "headline": "Not just advice. Outcomes.",
+    "items": [
+      {
+        "title": "We don't stop at slides",
+        "body": "Strategy without execution is fiction. We work from the first diagnosis through to go-live — and stay accountable for the result."
+      },
+      {
+        "title": "Modular by design",
+        "body": "Start with a focused sprint, scale to a full transformation. Our model grows with your ambition and adapts to your pace."
+      },
+      {
+        "title": "The Eidra advantage",
+        "body": "Access to 1,200+ specialists across creativity, engineering, data, and consulting — all under one roof. No hand-offs to strangers."
+      },
+      {
+        "title": "Relationship-first",
+        "body": "We sweat the details with you. Pragmatic, honest, and genuinely in it for the long term — not just the next invoice."
+      }
+    ]
+  },
+  "practices": {
+    "eyebrow": "Our practices",
+    "headline": "Five practices. One integrated offer.",
+    "subline": "Each practice is a deep capability in its own right. Together, they cover the complete growth agenda.",
+    "items": [
+      {
+        "id": "business-direction",
+        "name": "Business Direction",
+        "tagline": "Set the course. Steer with conviction.",
+        "description": "Corporate strategy, operating model design, M&A and post-merger integration, large-scale transformation. We help leadership teams make the calls that matter — and execute them with discipline.",
+        "capabilities": ["Corporate strategy", "Operating model", "M&A & integration", "Transformation management", "Organizational design"]
+      },
+      {
+        "id": "brand-marketing",
+        "name": "Brand & Marketing",
+        "tagline": "Build brands that earn attention.",
+        "description": "Brand strategy and positioning, marketing effectiveness, campaign architecture, and the commercial link between brand investment and revenue. We make brand measurably matter.",
+        "capabilities": ["Brand strategy", "Positioning & messaging", "Marketing transformation", "Campaign strategy", "Marketing analytics"]
+      },
+      {
+        "id": "commerce-ai",
+        "name": "Commerce & AI",
+        "tagline": "Grow faster. Decide smarter.",
+        "description": "Digital commerce, AI-powered growth initiatives, and data-driven decision-making that changes real behaviour. We connect emerging technology to commercial outcomes.",
+        "capabilities": ["Digital commerce", "AI strategy & implementation", "Growth analytics", "Pricing & monetisation", "Conversion optimisation"]
+      },
+      {
+        "id": "innovation-experience",
+        "name": "Innovation & Experience",
+        "tagline": "Design for impact, not just delight.",
+        "description": "Service design, product innovation, and customer experience — engineered for measurable impact from day one. We prototype, test, and scale.",
+        "capabilities": ["Service design", "Product innovation", "Customer experience", "Innovation sprints", "Design research"]
+      },
+      {
+        "id": "technology-product",
+        "name": "Technology & Product",
+        "tagline": "Close enough to the code to know when it matters.",
+        "description": "Product strategy, technology transformation, architecture advisory, and delivery. We bridge the gap between tech leadership and business value.",
+        "capabilities": ["Product strategy", "Tech transformation", "Architecture advisory", "Agile delivery", "Tech due diligence"]
+      }
+    ]
+  },
+  "proof": {
+    "eyebrow": "Track record",
+    "headline": "Numbers worth knowing.",
+    "stats": [
+      {
+        "value": "~80%",
+        "label": "of our projects are delivered together with at least one other Eidra company.",
+        "footnote": "Internal metric, 2025"
+      },
+      {
+        "value": "Lower",
+        "label": "consultant turnover than the industry average. The team you start with stays with you."
+      }
+    ],
+    "clientNote": "[PLACEHOLDER: Client names and logos — with permission]"
+  },
+  "cta": {
+    "headline": "Ready to move?",
+    "subline": "Tell us what you're working on. We'll tell you exactly how we can help.",
+    "button": { "label": "Talk to us", "href": "/contact" }
+  }
+}

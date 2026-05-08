@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "links": [
+      { "label": "For clients", "href": "/for-clients" },
+      { "label": "Careers", "href": "/careers" },
+      { "label": "About", "href": "/about" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "cta": { "label": "Talk to us", "href": "/contact" }
+  },
+  "footer": {
+    "tagline": "Empowering change by combining entrepreneurial drive, sharp intellect and a humble heart.",
+    "links": [
+      { "label": "For clients", "href": "/for-clients" },
+      { "label": "Careers", "href": "/careers" },
+      { "label": "About", "href": "/about" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "legal": "© 2025 Eidra Consulting. All rights reserved.",
+    "social": [
+      {
+        "label": "LinkedIn",
+        "href": "[PLACEHOLDER: LinkedIn URL]",
+        "icon": "linkedin"
+      }
+    ]
+  }
+}

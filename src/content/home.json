@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "Eidra Consulting — Nordic Management Consultancy",
+    "description": "Eidra Consulting is a Nordic management consultancy specializing in strategy and execution, where sharp intellect meets a humble, entrepreneurial drive.",
+    "ogImage": "/images/og-home.jpg"
+  },
+  "hero": {
+    "headline": "We help tomorrow's leaders accelerate growth and master complex change.",
+    "subline": "Powered by great minds, big heart, and the collective force of Eidra.",
+    "ctas": [
+      { "label": "Talk to us", "href": "/contact", "variant": "primary" },
+      { "label": "What we do", "href": "#what-we-do", "variant": "ghost-light" }
+    ]
+  },
+  "intro": {
+    "id": "what-we-do",
+    "eyebrow": "What we are",
+    "headline": "Strategy that thinks and hands that build.",
+    "body": [
+      "Eidra Consulting is a Nordic management consultancy specializing in strategy and execution, where sharp intellect meets a humble, entrepreneurial drive.",
+      "Born from the union of Cupole and Curamando Business Consulting — both with deep roots in strategy and execution — we bring together the consultative rigor of classic management consulting and the muscle to actually execute."
+    ],
+    "stats": [
+      { "value": "105", "label": "Consultants in Sweden" },
+      { "value": "1,200+", "label": "Eidra group colleagues" },
+      { "value": "2025", "label": "Founded" },
+      { "value": "5", "label": "Practices" }
+    ]
+  },
+  "commitments": {
+    "eyebrow": "How we work",
+    "headline": "Three commitments we never break.",
+    "items": [
+      {
+        "title": "Empathic excellence",
+        "body": "High standards and genuine care are not mutually exclusive. We hold both — for clients, for colleagues, for craft."
+      },
+      {
+        "title": "Navigate boldly",
+        "body": "We lead from the front and embrace complexity. Uncertainty is our home territory, not something we politely sidestep."
+      },
+      {
+        "title": "Act like owners",
+        "body": "Entrepreneurial spirit, accountable mindset. We treat every engagement as if we built the business ourselves."
+      }
+    ]
+  },
+  "proofBar": {
+    "stats": [
+      { "value": "105", "label": "Consultants", "sub": "across Sweden" },
+      { "value": "1,200+", "label": "Eidra colleagues", "sub": "in the group" },
+      { "value": "5", "label": "Practices", "sub": "end-to-end" },
+      { "value": "~80%", "label": "Projects", "sub": "with Eidra sister companies*", "footnote": "* Internal metric, 2025" }
+    ]
+  },
+  "practices": {
+    "eyebrow": "Our practices",
+    "headline": "Five practices. One integrated offer.",
+    "subline": "We cover the full growth agenda — from direction to delivery.",
+    "items": [
+      {
+        "name": "Business Direction",
+        "description": "Strategy, operating model, M&A, transformation. We set the direction and help you hold course.",
+        "href": "/for-clients#business-direction"
+      },
+      {
+        "name": "Brand & Marketing",
+        "description": "Brand strategy, positioning, campaigns, and the connective tissue between brand and commercial outcomes.",
+        "href": "/for-clients#brand-marketing"
+      },
+      {
+        "name": "Commerce & AI",
+        "description": "Digital commerce, AI-powered growth, data-driven decision-making that actually changes behaviour.",
+        "href": "/for-clients#commerce-ai"
+      },
+      {
+        "name": "Innovation & Experience",
+        "description": "Service design, product innovation, and customer experience engineered for measurable impact.",
+        "href": "/for-clients#innovation-experience"
+      },
+      {
+        "name": "Technology & Product",
+        "description": "Product strategy, tech transformation, and delivery — close enough to the code to know when it matters.",
+        "href": "/for-clients#technology-product"
+      }
+    ]
+  },
+  "cta": {
+    "headline": "Want to unlock your future potential?",
+    "subline": "Tell us about your challenge. We'll take it from there.",
+    "button": { "label": "Let's get in touch", "href": "/contact" }
+  }
+}

@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Eidra Sans Webfonts ───────────────────────────────────────────────── */
+@font-face {
+  font-family: 'Eidra Sans';
+  src: url('/fonts/EidraSans-Regular.woff2') format('woff2'),
+       url('/fonts/EidraSans-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Eidra Sans';
+  src: url('/fonts/EidraSans-RegularItalic.woff2') format('woff2'),
+       url('/fonts/EidraSans-RegularItalic.woff') format('woff');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Eidra Sans';
+  src: url('/fonts/EidraSans-Bold.woff2') format('woff2'),
+       url('/fonts/EidraSans-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Eidra Sans';
+  src: url('/fonts/EidraSans-BoldItalic.woff2') format('woff2'),
+       url('/fonts/EidraSans-BoldItalic.woff') format('woff');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ─── CSS Custom Properties ─────────────────────────────────────────────── */
+:root {
+  --color-charcoal: #2A2A2A;
+  --color-cream: #F0EDE5;
+  --color-amber: #F9A21C;
+  --color-white: #FFFFFF;
+  --color-mid: #767676;
+  --color-border: #E2DDD5;
+}
+
+/* ─── Base Reset ────────────────────────────────────────────────────────── */
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-charcoal bg-white;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold leading-tight;
+  }
+
+  a {
+    @apply text-inherit no-underline;
+  }
+
+  img, video {
+    @apply max-w-full;
+  }
+
+  /* Respect reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* ─── Utilities ─────────────────────────────────────────────────────────── */
+@layer utilities {
+  .section-pad {
+    @apply py-24 md:py-32;
+  }
+
+  .container-wide {
+    @apply mx-auto px-6 md:px-10 lg:px-16 max-w-[1280px];
+  }
+
+  .container-narrow {
+    @apply mx-auto px-6 md:px-10 lg:px-16 max-w-[960px];
+  }
+
+  .eyebrow {
+    @apply text-eyebrow uppercase tracking-[0.12em] font-bold text-amber;
+  }
+
+  .link-amber {
+    @apply relative inline-block;
+  }
+
+  .link-amber::after {
+    content: '';
+    @apply absolute bottom-0 left-0 w-0 h-px bg-amber transition-all duration-300;
+  }
+
+  .link-amber:hover::after {
+    @apply w-full;
+  }
+}

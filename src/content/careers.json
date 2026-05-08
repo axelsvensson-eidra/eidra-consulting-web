@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Careers — Eidra Consulting",
+    "description": "Join a team of humble changemakers. At Eidra Consulting, you'll be challenged, supported, and blown away — every single day.",
+    "ogImage": "/images/og-careers.jpg"
+  },
+  "hero": {
+    "eyebrow": "Careers",
+    "headline": "Blown away,\nevery day.",
+    "subline": "Our context is ever-changing, dynamic, and challenging. That's not something we tolerate — it's something we seek."
+  },
+  "pitch": {
+    "eyebrow": "Why Eidra Consulting",
+    "headline": "Inspired by change.\nFocused on impact.",
+    "body": "Different in craft, united by ambitions. We are a place where sharp intellect, humble hearts, and entrepreneurial drive meet — and where you can grow into your best professional self.",
+    "pillars": [
+      {
+        "title": "Work-life balance, for real",
+        "body": "Flexibility, genuine balance, and real security. You're in the driver's seat. We don't just say this — we build it into how we operate."
+      },
+      {
+        "title": "Distributed leadership",
+        "body": "Mentors, level leads, project teams — a layered support structure that means you're never navigating alone. Growth is a team sport here."
+      },
+      {
+        "title": "Community, not just colleagues",
+        "body": "Bi-annual conferences, Friday Fiestas, practice meetups, and ten employee-run clubs. We invest in the social fabric because great work comes from great culture."
+      }
+    ]
+  },
+  "profiles": {
+    "eyebrow": "Who thrives here",
+    "headline": "This place is built for you if—",
+    "items": [
+      "You challenge the status quo, not just the brief.",
+      "You hold yourself accountable and take pride in craft.",
+      "You bring empathy to every client conversation.",
+      "You want to grow fast — and help others do the same.",
+      "You're energized by complexity, not exhausted by it."
+    ]
+  },
+  "life": {
+    "eyebrow": "Life at EC",
+    "headline": "We take culture seriously.",
+    "body": "105 consultants. Ten clubs. One team. From Food & Wine to Extreme sports, from cultural events to Gothenburg meetups — we build the kind of place people genuinely don't want to leave.",
+    "clubs": [
+      "Food & Wine", "Golf", "Fitness", "Running", "Extreme", "Balance", "Culture", "Racket", "Gothenburg"
+    ],
+    "photoNote": "[PLACEHOLDER: Life at EC photography]"
+  },
+  "ctas": {
+    "primary": { "label": "See open roles", "href": "[PLACEHOLDER: careers URL]" },
+    "secondary": { "label": "Talk to us", "href": "/contact" }
+  }
+}

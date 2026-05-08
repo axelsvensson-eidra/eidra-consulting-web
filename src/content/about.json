@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "About — Eidra Consulting",
+    "description": "Eidra Consulting is a Nordic management consultancy formed from the merger of Cupole and Curamando Business Consulting. Humble changemakers. Sharp intellect. Nordic roots.",
+    "ogImage": "/images/og-about.jpg"
+  },
+  "hero": {
+    "eyebrow": "About us",
+    "headline": "Humble changemakers.\nSharp intellect.\nNordic roots.",
+    "subline": "Eidra Consulting is what happens when two proven forces come together with one shared ambition."
+  },
+  "story": {
+    "eyebrow": "Our story",
+    "headline": "Two firms. One vision. Zero compromise.",
+    "body": [
+      "Eidra Consulting was formed in 2025 from the merger of Cupole and Curamando Business Consulting — two firms that had independently built reputations for strategic rigor and real-world execution.",
+      "Together, we've created something that didn't exist before: a consultancy with the intellectual firepower of classic management consulting and the operational capability to actually deliver. Not hand off. Deliver.",
+      "105 consultants. Stockholm and Gothenburg. And the full force of the Eidra ecosystem behind every engagement."
+    ],
+    "facts": [
+      { "value": "2025", "label": "Founded" },
+      { "value": "105", "label": "Consultants" },
+      { "value": "2", "label": "Offices — Stockholm & Gothenburg" }
+    ]
+  },
+  "eidraGroup": {
+    "eyebrow": "The Eidra collective",
+    "headline": "The scale of a powerhouse.\nThe mindset of a boutique.",
+    "body": "Eidra was founded in 2019 with a bold idea: build a new kind of collective, where highly specialized companies collaborate as one. Today, Eidra is 1,200+ thinkers and doers, across 100+ active partnerships, from 50+ nationalities — with over 800 client engagements delivered.",
+    "stats": [
+      { "value": "1,200+", "label": "Colleagues in the group" },
+      { "value": "100+", "label": "Active partners" },
+      { "value": "+50", "label": "Nationalities" },
+      { "value": "800+", "label": "Client engagements" }
+    ],
+    "note": "Partner-owned. Skin in the game. Always."
+  },
+  "vision": {
+    "eyebrow": "Our vision",
+    "quote": "Empowering change by combining entrepreneurial drive, sharp intellect and a humble heart.",
+    "body": "That's not marketing copy. It's the lens through which we hire, sell, deliver, and grow. We believe consulting done right is one of the highest-leverage ways to create lasting organizational change."
+  },
+  "leadership": {
+    "eyebrow": "Leadership",
+    "headline": "The team behind the work.",
+    "members": [
+      {
+        "name": "[PLACEHOLDER: Name]",
+        "title": "Managing Director",
+        "photo": "[PLACEHOLDER: photo]"
+      },
+      {
+        "name": "[PLACEHOLDER: Name]",
+        "title": "Chief Operating Officer",
+        "photo": "[PLACEHOLDER: photo]"
+      },
+      {
+        "name": "[PLACEHOLDER: Name]",
+        "title": "Chief Commercial Officer",
+        "photo": "[PLACEHOLDER: photo]"
+      }
+    ]
+  },
+  "cta": {
+    "headline": "Want to know more?",
+    "subline": "We'd love to tell you about what we're building.",
+    "button": { "label": "Talk to us", "href": "/contact" }
+  }
+}

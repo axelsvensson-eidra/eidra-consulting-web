@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "title": "Contact — Eidra Consulting",
+    "description": "Tell us about your challenge. We'll respond within 24 hours.",
+    "ogImage": "/images/og-contact.jpg"
+  },
+  "hero": {
+    "eyebrow": "Get in touch",
+    "headline": "Let's talk.",
+    "subline": "Tell us about your challenge or opportunity. We'll respond within 24 hours."
+  },
+  "form": {
+    "fields": [
+      { "name": "name", "label": "Full name", "type": "text", "required": true },
+      { "name": "company", "label": "Company", "type": "text", "required": false },
+      { "name": "email", "label": "Email address", "type": "email", "required": true },
+      { "name": "message", "label": "What's on your mind?", "type": "textarea", "required": true }
+    ],
+    "submit": "Send message",
+    "successMessage": "Thank you — we'll be in touch shortly.",
+    "action": "mailto:[PLACEHOLDER: hello@eidraconsulting.com]"
+  },
+  "info": {
+    "email": "[PLACEHOLDER: hello@eidraconsulting.com]",
+    "address": "[PLACEHOLDER: Stockholm office address]",
+    "linkedin": "[PLACEHOLDER: LinkedIn URL]"
+  }
+}
